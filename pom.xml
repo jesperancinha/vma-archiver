@@ -15,8 +15,8 @@
         <maven.compiler.target>${java.version}</maven.compiler.target>
         <maven-compiler-plugin.version>3.10.1</maven-compiler-plugin.version>
         <spring-boot.version>4.1.0</spring-boot.version>
-        <kotlin.version>2.4.0</kotlin.version>
-        <kotlinx.version>1.10.2</kotlinx.version>
+        <kotlin.version>2.5.0</kotlin.version>
+        <kotlinx.version>1.11.0</kotlinx.version>
         <kotest.version>4.0.7</kotest.version>
         <springmockk.version>4.0.2</springmockk.version>
         <kotest-assertions.version>6.0.7</kotest-assertions.version>
