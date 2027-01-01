@@ -2,7 +2,7 @@ version: 2.1
 jobs:
   build:
     docker:
-      - image: eclipse-temurin:11-alpine
+      - image: maven:3.10.2-eclipse-temurin-25
     environment:
       MAVEN_OPTS: -Xmx3200m
     steps:
