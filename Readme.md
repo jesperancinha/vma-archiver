@@ -273,8 +273,8 @@ This is done in MAC-OS and Linux machines on `/etc/hosts`:
 
 ---
 ```shell
-sdk install java 17-open
-sdk use java 17-open
+sdk install java 25-tem
+sdk use java 25-tem
 ```
 ---
 </details>
