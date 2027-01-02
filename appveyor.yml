@@ -1,0 +1,13 @@
+image: Ubuntu2404
+
+services:
+  - docker
+
+install:
+  - sudo apt-get update
+  - sudo apt-get install -y maven openjdk-25-jdk
+
+build_script:
+  - mvn -B clean install
+
+test: off
