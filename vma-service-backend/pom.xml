@@ -181,9 +181,6 @@
                         <goals>
                             <goal>compile</goal>
                         </goals>
-                        <configuration>
-                            <sourceDirs>src/main/kotlin</sourceDirs>
-                        </configuration>
                     </execution>
                     <execution>
                         <id>test-compile</id>
