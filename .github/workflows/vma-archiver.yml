@@ -2,7 +2,7 @@ name: Build vma-archiver
 
 on:
   push:
-    branches: [ '**' ]
+    branches: [ main ]
   pull_request:
     branches: [ '**' ]
   workflow_dispatch:
