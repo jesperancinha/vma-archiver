@@ -19,7 +19,7 @@
   "devDependencies": {
     "cypress": "15.20.1",
     "ts-node": "^10.9.2",
-    "typescript": "^6.0.3"
+    "typescript": "^7.1.2"
   },
   "dependencies": {
     "chai-uuid": "^1.0.6",
